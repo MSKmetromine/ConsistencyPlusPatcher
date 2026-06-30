@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "consistencypluspatcher",
+  "version": "${version}",
+
+  "name": "ConsistencyPlusPatcher",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/consistencypluspatcher/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.polyakhovav.consistencypluspatcher.ConsistencyPlusPatcher"
+    ]
+  },
+
+  "mixins": [
+    "consistencypluspatcher.mixins.json"
+  ],
+
+  "depends": {
+  }
+}

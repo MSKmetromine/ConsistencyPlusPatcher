@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.polyakhovav.consistencypluspatcher.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SpreadableGrassBlockMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
